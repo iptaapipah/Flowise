@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="id" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Produk Kreator - Looping, Compress, Watermark</title>
+    <meta name="description" content="Alat kreator video: looping, compress, watermark. Cepat, ringan, dan ramah mobile." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script>document.documentElement.classList.remove('no-js');</script>
+  </head>
+  <body>
+    <a class="skip-link" href="#hero">Lewati ke konten</a>
+
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#hero" class="brand" aria-label="Kembali ke awal">Kreator<span class="brand-dot">.</span></a>
+
+        <nav class="desktop-nav" aria-label="Navigasi utama">
+          <a href="#fitur">Fitur</a>
+          <a href="#steps">Langkah</a>
+          <a href="#banding">Banding</a>
+          <a href="#pricing">Harga</a>
+          <a href="#bonus">Bonus</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <button id="burger" class="burger" aria-label="Buka menu" aria-controls="drawer" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <div id="backdrop" class="backdrop" hidden></div>
+      <aside id="drawer" class="drawer" aria-hidden="true">
+        <nav class="drawer-nav" aria-label="Navigasi seluler">
+          <a href="#fitur">Fitur</a>
+          <a href="#steps">Langkah</a>
+          <a href="#banding">Banding</a>
+          <a href="#pricing">Harga</a>
+          <a href="#bonus">Bonus</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+      </aside>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section id="hero" class="section hero">
+        <div class="container grid hero-grid">
+          <div class="hero-copy">
+            <h1>Workflow Video Lebih Cepat untuk Kreator</h1>
+            <p class="lead">Looping, compress, dan watermark dalam hitungan detik. Tanpa ribet, kualitas tetap mantap.</p>
+            <div class="actions">
+              <a href="#pricing" class="btn btn-accent">Mulai Sekarang</a>
+              <a href="#fitur" class="btn btn-ghost">Lihat Fitur</a>
+            </div>
+
+            <div class="countdown" aria-label="Hitung mundur promo berakhir">
+              <div class="cd-item"><span id="cd-d">0</span><small>Hari</small></div>
+              <div class="cd-item"><span id="cd-h">0</span><small>Jam</small></div>
+              <div class="cd-item"><span id="cd-m">0</span><small>Menit</small></div>
+              <div class="cd-item"><span id="cd-s">0</span><small>Detik</small></div>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <div class="media-placeholder" aria-hidden="true">Preview Area</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fitur -->
+      <section id="fitur" class="section">
+        <div class="container">
+          <h2 class="section-title">Fitur Unggulan</h2>
+          <div class="grid cards grid-3">
+            <article class="card">
+              <h3>Looping Otomatis</h3>
+              <p>Ulangi segmen video dengan mulus untuk konten yang lebih engaging.</p>
+            </article>
+            <article class="card">
+              <h3>Compress Pintar</h3>
+              <p>Kurangi ukuran tanpa mengorbankan kualitas. Hemat waktu unggah.</p>
+            </article>
+            <article class="card">
+              <h3>Watermark Cepat</h3>
+              <p>Lindungi karya Anda dengan watermark yang rapi dan fleksibel.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Steps -->
+      <section id="steps" class="section alt">
+        <div class="container">
+          <h2 class="section-title">4 Langkah Sederhana</h2>
+          <div class="grid cards grid-4">
+            <article class="card step">
+              <div class="step-num">1</div>
+              <h3>Impor</h3>
+              <p>Upload video Anda atau tempel tautan.</p>
+            </article>
+            <article class="card step">
+              <div class="step-num">2</div>
+              <h3>Pilih Fitur</h3>
+              <p>Terapkan looping, compress, atau watermark.</p>
+            </article>
+            <article class="card step">
+              <div class="step-num">3</div>
+              <h3>Pratinjau</h3>
+              <p>Sesuaikan durasi, kualitas, dan posisi watermark.</p>
+            </article>
+            <article class="card step">
+              <div class="step-num">4</div>
+              <h3>Ekspor</h3>
+              <p>Download hasilnya. Siap diunggah ke mana saja.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Banding -->
+      <section id="banding" class="section">
+        <div class="container">
+          <h2 class="section-title">Perbandingan</h2>
+          <div class="table-wrapper">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Fitur</th>
+                  <th>Personal</th>
+                  <th>Agency</th>
+                  <th>Super</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Resolusi Ekspor</td>
+                  <td>1080p</td>
+                  <td>4K</td>
+                  <td>4K + Pro</td>
+                </tr>
+                <tr>
+                  <td>Watermark Kustom</td>
+                  <td>Ya</td>
+                  <td>Ya</td>
+                  <td>Ya + Preset</td>
+                </tr>
+                <tr>
+                  <td>Batas File</td>
+                  <td>1 GB</td>
+                  <td>5 GB</td>
+                  <td>10 GB</td>
+                </tr>
+                <tr>
+                  <td>Template Loop</td>
+                  <td>5</td>
+                  <td>20</td>
+                  <td>Tak terbatas</td>
+                </tr>
+                <tr>
+                  <td>Lisensi Komersial</td>
+                  <td>-</td>
+                  <td>Ya</td>
+                  <td>Ya</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing -->
+      <section id="pricing" class="section alt">
+        <div class="container">
+          <h2 class="section-title">Paket Harga</h2>
+          <div class="grid cards grid-3">
+            <article class="card pricing">
+              <h3>Personal</h3>
+              <p class="price">Rp149K<span>/bulan</span></p>
+              <ul class="features">
+                <li>1080p export</li>
+                <li>Watermark kustom</li>
+                <li>5 template loop</li>
+              </ul>
+              <a href="#" class="btn btn-ghost">Pilih Personal</a>
+            </article>
+
+            <article class="card pricing featured">
+              <div class="badge">Terpopuler</div>
+              <h3>Agency</h3>
+              <p class="price">Rp399K<span>/bulan</span></p>
+              <ul class="features">
+                <li>4K export</li>
+                <li>Lisensi komersial</li>
+                <li>20 template loop</li>
+              </ul>
+              <a href="#" class="btn btn-accent">Pilih Agency</a>
+            </article>
+
+            <article class="card pricing">
+              <h3>Super</h3>
+              <p class="price">Rp899K<span>/bulan</span></p>
+              <ul class="features">
+                <li>4K + Pro preset</li>
+                <li>Tanpa batas template</li>
+                <li>Batas file 10 GB</li>
+              </ul>
+              <a href="#" class="btn btn-ghost">Pilih Super</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bonus -->
+      <section id="bonus" class="section">
+        <div class="container">
+          <h2 class="section-title">Bonus</h2>
+          <div class="grid cards grid-2">
+            <article class="card">
+              <h3>Pack Preset</h3>
+              <p>Preset warna dan transisi eksklusif untuk mempercepat proses.</p>
+            </article>
+            <article class="card">
+              <h3>Workshop</h3>
+              <p>Akses rekaman workshop editing produktif untuk kreator.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="section alt">
+        <div class="container">
+          <h2 class="section-title">Pertanyaan Umum</h2>
+          <div class="faq">
+            <details>
+              <summary>Apakah aplikasi ini berjalan di browser?</summary>
+              <p>Ya, berjalan di browser modern. Tidak perlu instalasi.</p>
+            </details>
+            <details>
+              <summary>Apakah ada batasan ukuran file?</summary>
+              <p>Ya, sesuai paket yang dipilih (lihat tabel banding).</p>
+            </details>
+            <details>
+              <summary>Bisakah saya membatalkan kapan saja?</summary>
+              <p>Tentu. Paket berlaku bulanan tanpa kontrak.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>© 2025 Kreator. Semua hak dilindungi.</p>
+        <a class="muted" href="#hero">Kembali ke atas ↑</a>
+      </div>
+    </footer>
+
+    <!-- Elementor-friendly (copy-only, tanpa <html>/<head>/<body>) -->
+    <!--
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#hero" class="brand">Kreator<span class="brand-dot">.</span></a>
+        <nav class="desktop-nav" aria-label="Navigasi utama">
+          <a href="#fitur">Fitur</a>
+          <a href="#steps">Langkah</a>
+          <a href="#banding">Banding</a>
+          <a href="#pricing">Harga</a>
+          <a href="#bonus">Bonus</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <button id="burger" class="burger" aria-label="Buka menu" aria-controls="drawer" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <div id="backdrop" class="backdrop" hidden></div>
+      <aside id="drawer" class="drawer" aria-hidden="true">
+        <nav class="drawer-nav" aria-label="Navigasi seluler">
+          <a href="#fitur">Fitur</a>
+          <a href="#steps">Langkah</a>
+          <a href="#banding">Banding</a>
+          <a href="#pricing">Harga</a>
+          <a href="#bonus">Bonus</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+      </aside>
+    </header>
+
+    <main>
+      <!-- Hero, Fitur, Steps, Banding, Pricing, Bonus, FAQ — sama seperti di atas -->
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>© 2025 Kreator. Semua hak dilindungi.</p>
+        <a class="muted" href="#hero">Kembali ke atas ↑</a>
+      </div>
+    </footer>
+    -->
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
