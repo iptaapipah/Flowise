@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>LoopLess – Kompres & Loop Video Tanpa Watermark</title>
+    <meta name="description" content="Alat online untuk looping, kompres, dan hapus watermark video. Cepat, ringan, dan tanpa instalasi." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#hero">Lewati ke konten</a>
+
+    <header class="site-header" role="banner">
+      <div class="container nav">
+        <a href="#hero" class="brand" aria-label="LoopLess beranda">
+          <span class="logo-dot" aria-hidden="true"></span>
+          <span class="brand-text">LoopLess</span>
+        </a>
+        <nav class="desktop-nav" aria-label="Navigasi utama">
+          <a href="#fitur">Fitur</a>
+          <a href="#langkah">Langkah</a>
+          <a href="#banding">Banding</a>
+          <a href="#harga">Pricing</a>
+          <a href="#bonus">Bonus</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="nav-cta">
+          <a class="btn btn-sm btn-primary" href="#harga">Mulai</a>
+          <button id="burger" class="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="drawer">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div id="overlay" class="overlay" hidden></div>
+    <aside id="drawer" class="drawer" aria-hidden="true" hidden>
+      <div class="drawer-header">
+        <span class="brand">
+          <span class="logo-dot" aria-hidden="true"></span>
+          <span class="brand-text">LoopLess</span>
+        </span>
+        <button id="close-drawer" class="icon-btn" aria-label="Tutup menu">✕</button>
+      </div>
+      <nav class="drawer-nav">
+        <a href="#fitur" class="drawer-link">Fitur</a>
+        <a href="#langkah" class="drawer-link">Langkah</a>
+        <a href="#banding" class="drawer-link">Banding</a>
+        <a href="#harga" class="drawer-link">Pricing</a>
+        <a href="#bonus" class="drawer-link">Bonus</a>
+        <a href="#faq" class="drawer-link">FAQ</a>
+      </nav>
+    </aside>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>Kompres, Loop, dan Hilangkan Watermark Video—Mudah & Cepat</h1>
+            <p class="lead">Workflow video lebih ringkas. Tidak perlu instal, tidak perlu ribet. Cukup unggah dan jadi.</p>
+            <div class="cta-row">
+              <a class="btn btn-primary btn-lg" href="#harga">Mulai Sekarang</a>
+              <a class="btn btn-ghost btn-lg" href="#fitur">Pelajari Fitur</a>
+            </div>
+            <div class="countdown" aria-label="Hitung mundur promo berakhir">
+              <div class="cd-item"><span id="cd-d">00</span><small>Hari</small></div>
+              <div class="cd-item"><span id="cd-h">00</span><small>Jam</small></div>
+              <div class="cd-item"><span id="cd-m">00</span><small>Menit</small></div>
+              <div class="cd-item"><span id="cd-s">00</span><small>Detik</small></div>
+            </div>
+          </div>
+          <div class="hero-media">
+            <div class="hero-card">
+              <div class="badge">Tanpa Watermark</div>
+              <div class="mock-video" aria-label="Pratinjau video"></div>
+              <div class="meta-row">
+                <span>H.264 • 1080p</span>
+                <span class="sep">•</span>
+                <span>Ukuran -65%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="fitur" class="section">
+        <div class="container">
+          <h2 class="section-title">Fitur Unggulan</h2>
+          <div class="grid grid-3">
+            <div class="card">
+              <div class="icon">🔁</div>
+              <h3>Looping Otomatis</h3>
+              <p>Atur jumlah pengulangan atau durasi target, ekspor instan tanpa repot timeline.</p>
+            </div>
+            <div class="card">
+              <div class="icon">🗜️</div>
+              <h3>Kompresi Pintar</h3>
+              <p>Kurangi ukuran hingga 70% dengan kualitas visual tetap tajam untuk sosial media.</p>
+            </div>
+            <div class="card">
+              <div class="icon">🚫</div>
+              <h3>Hapus Watermark</h3>
+              <p>Algoritme masking membantu menyamarkan watermark statis tanpa artefak berlebih.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="langkah" class="section alt">
+        <div class="container">
+          <h2 class="section-title">4 Langkah Sederhana</h2>
+          <div class="grid grid-4 steps">
+            <div class="step">
+              <div class="step-num">1</div>
+              <h3>Unggah</h3>
+              <p>Tarik-lepas atau pilih file dari perangkat Anda.</p>
+            </div>
+            <div class="step">
+              <div class="step-num">2</div>
+              <h3>Pilih Mode</h3>
+              <p>Loop, kompresi, atau hapus watermark sesuai kebutuhan.</p>
+            </div>
+            <div class="step">
+              <div class="step-num">3</div>
+              <h3>Sesuaikan</h3>
+              <p>Atur parameter kualitas, durasi, resolusi, dan format.</p>
+            </div>
+            <div class="step">
+              <div class="step-num">4</div>
+              <h3>Ekspor</h3>
+              <p>Unduh hasilnya. Selesai. Cepat dan efisien.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="banding" class="section">
+        <div class="container">
+          <h2 class="section-title">Bandingkan Paket</h2>
+          <div class="table-scroll">
+            <table class="comparison">
+              <thead>
+                <tr>
+                  <th>Fitur</th>
+                  <th>Personal</th>
+                  <th>Agency</th>
+                  <th>Super</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Tanpa Watermark</td><td>✓</td><td>✓</td><td>✓</td></tr>
+                <tr><td>Batas File</td><td>2 GB</td><td>10 GB</td><td>20 GB</td></tr>
+                <tr><td>Batch Processing</td><td>—</td><td>✓</td><td>✓</td></tr>
+                <tr><td>Preset Kustom</td><td>—</td><td>✓</td><td>✓</td></tr>
+                <tr><td>Kecepatan Prioritas</td><td>—</td><td>—</td><td>✓</td></tr>
+                <tr><td>Dukungan</td><td>Email</td><td>Prioritas</td><td>24/7</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="harga" class="section alt">
+        <div class="container">
+          <h2 class="section-title">Pilih Paket</h2>
+          <div class="grid grid-3 pricing">
+            <div class="price-card">
+              <h3>Personal</h3>
+              <p class="price">Rp99k<span>/bln</span></p>
+              <ul class="features">
+                <li>Tanpa watermark</li>
+                <li>Kompresi cerdas</li>
+                <li>Batas 2 GB/file</li>
+              </ul>
+              <a class="btn btn-outline" href="#">Coba Personal</a>
+            </div>
+            <div class="price-card featured">
+              <div class="tag">Terpopuler</div>
+              <h3>Agency</h3>
+              <p class="price">Rp249k<span>/bln</span></p>
+              <ul class="features">
+                <li>Semua di Personal</li>
+                <li>Batch processing</li>
+                <li>Preset kustom</li>
+              </ul>
+              <a class="btn btn-primary" href="#">Pilih Agency</a>
+            </div>
+            <div class="price-card">
+              <h3>Super</h3>
+              <p class="price">Rp499k<span>/bln</span></p>
+              <ul class="features">
+                <li>Semua di Agency</li>
+                <li>Kecepatan prioritas</li>
+                <li>Dukungan 24/7</li>
+              </ul>
+              <a class="btn btn-contrast" href="#">Go Super</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="bonus" class="section">
+        <div class="container">
+          <h2 class="section-title">Bonus Eksklusif</h2>
+          <div class="grid grid-2">
+            <div class="card bonus">
+              <h3>50 Preset Sosial</h3>
+              <p>Template rasio dan bitrate optimal untuk TikTok, IG, YouTube, dan Shorts.</p>
+            </div>
+            <div class="card bonus">
+              <h3>Pack Transisi</h3>
+              <p>20 transisi halus untuk loop seamless dan bumper promosi.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section alt">
+        <div class="container">
+          <h2 class="section-title">Pertanyaan Umum</h2>
+          <div class="faq">
+            <details>
+              <summary>Apakah hasilnya tanpa watermark?</summary>
+              <div class="answer">Ya, semua paket menghasilkan video tanpa watermark.</div>
+            </details>
+            <details>
+              <summary>Apakah file saya aman?</summary>
+              <div class="answer">Pemrosesan terenkripsi. File dihapus otomatis setelah selesai.</div>
+            </details>
+            <details>
+              <summary>Apakah bisa digunakan di HP?</summary>
+              <div class="answer">Bisa, aplikasi web ini mobile-first dan berjalan di peramban modern.</div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="kontak">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <span class="logo-dot" aria-hidden="true"></span>
+          <span class="brand-text">LoopLess</span>
+        </div>
+        <nav class="footer-nav">
+          <a href="#fitur">Fitur</a>
+          <a href="#harga">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="copy">© <span id="year"></span> LoopLess. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <!-- Elementor-friendly variant (copy inside a HTML widget). No <html>/<head>/<body>. -->
+    <!--
+    <div class="elementor-embed">
+      <header class="site-header" role="banner">
+        <div class="container nav">
+          <a href="#hero" class="brand" aria-label="LoopLess beranda">
+            <span class="logo-dot" aria-hidden="true"></span>
+            <span class="brand-text">LoopLess</span>
+          </a>
+          <nav class="desktop-nav" aria-label="Navigasi utama">
+            <a href="#fitur">Fitur</a>
+            <a href="#langkah">Langkah</a>
+            <a href="#banding">Banding</a>
+            <a href="#harga">Pricing</a>
+            <a href="#bonus">Bonus</a>
+            <a href="#faq">FAQ</a>
+          </nav>
+          <div class="nav-cta">
+            <a class="btn btn-sm btn-primary" href="#harga">Mulai</a>
+            <button id="burger" class="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="drawer">
+              <span></span><span></span><span></span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div id="overlay" class="overlay" hidden></div>
+      <aside id="drawer" class="drawer" aria-hidden="true" hidden>
+        <div class="drawer-header">
+          <span class="brand">
+            <span class="logo-dot" aria-hidden="true"></span>
+            <span class="brand-text">LoopLess</span>
+          </span>
+          <button id="close-drawer" class="icon-btn" aria-label="Tutup menu">✕</button>
+        </div>
+        <nav class="drawer-nav">
+          <a href="#fitur" class="drawer-link">Fitur</a>
+          <a href="#langkah" class="drawer-link">Langkah</a>
+          <a href="#banding" class="drawer-link">Banding</a>
+          <a href="#harga" class="drawer-link">Pricing</a>
+          <a href="#bonus" class="drawer-link">Bonus</a>
+          <a href="#faq" class="drawer-link">FAQ</a>
+        </nav>
+      </aside>
+
+      <main>
+        <section id="hero" class="hero">
+          <div class="container hero-grid">
+            <div class="hero-copy">
+              <h1>Kompres, Loop, dan Hilangkan Watermark Video—Mudah & Cepat</h1>
+              <p class="lead">Workflow video lebih ringkas. Tidak perlu instal, tidak perlu ribet. Cukup unggah dan jadi.</p>
+              <div class="cta-row">
+                <a class="btn btn-primary btn-lg" href="#harga">Mulai Sekarang</a>
+                <a class="btn btn-ghost btn-lg" href="#fitur">Pelajari Fitur</a>
+              </div>
+              <div class="countdown" aria-label="Hitung mundur promo berakhir">
+                <div class="cd-item"><span id="cd-d">00</span><small>Hari</small></div>
+                <div class="cd-item"><span id="cd-h">00</span><small>Jam</small></div>
+                <div class="cd-item"><span id="cd-m">00</span><small>Menit</small></div>
+                <div class="cd-item"><span id="cd-s">00</span><small>Detik</small></div>
+              </div>
+            </div>
+            <div class="hero-media">
+              <div class="hero-card">
+                <div class="badge">Tanpa Watermark</div>
+                <div class="mock-video" aria-label="Pratinjau video"></div>
+                <div class="meta-row">
+                  <span>H.264 • 1080p</span>
+                  <span class="sep">•</span>
+                  <span>Ukuran -65%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="fitur" class="section">
+          <div class="container">
+            <h2 class="section-title">Fitur Unggulan</h2>
+            <div class="grid grid-3">
+              <div class="card">
+                <div class="icon">🔁</div>
+                <h3>Looping Otomatis</h3>
+                <p>Atur jumlah pengulangan atau durasi target, ekspor instan tanpa repot timeline.</p>
+              </div>
+              <div class="card">
+                <div class="icon">🗜️</div>
+                <h3>Kompresi Pintar</h3>
+                <p>Kurangi ukuran hingga 70% dengan kualitas visual tetap tajam untuk sosial media.</p>
+              </div>
+              <div class="card">
+                <div class="icon">🚫</div>
+                <h3>Hapus Watermark</h3>
+                <p>Algoritme masking membantu menyamarkan watermark statis tanpa artefak berlebih.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="langkah" class="section alt">
+          <div class="container">
+            <h2 class="section-title">4 Langkah Sederhana</h2>
+            <div class="grid grid-4 steps">
+              <div class="step">
+                <div class="step-num">1</div>
+                <h3>Unggah</h3>
+                <p>Tarik-lepas atau pilih file dari perangkat Anda.</p>
+              </div>
+              <div class="step">
+                <div class="step-num">2</div>
+                <h3>Pilih Mode</h3>
+                <p>Loop, kompresi, atau hapus watermark sesuai kebutuhan.</p>
+              </div>
+              <div class="step">
+                <div class="step-num">3</div>
+                <h3>Sesuaikan</h3>
+                <p>Atur parameter kualitas, durasi, resolusi, dan format.</p>
+              </div>
+              <div class="step">
+                <div class="step-num">4</div>
+                <h3>Ekspor</h3>
+                <p>Unduh hasilnya. Selesai. Cepat dan efisien.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="banding" class="section">
+          <div class="container">
+            <h2 class="section-title">Bandingkan Paket</h2>
+            <div class="table-scroll">
+              <table class="comparison">
+                <thead>
+                  <tr>
+                    <th>Fitur</th>
+                    <th>Personal</th>
+                    <th>Agency</th>
+                    <th>Super</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Tanpa Watermark</td><td>✓</td><td>✓</td><td>✓</td></tr>
+                  <tr><td>Batas File</td><td>2 GB</td><td>10 GB</td><td>20 GB</td></tr>
+                  <tr><td>Batch Processing</td><td>—</td><td>✓</td><td>✓</td></tr>
+                  <tr><td>Preset Kustom</td><td>—</td><td>✓</td><td>✓</td></tr>
+                  <tr><td>Kecepatan Prioritas</td><td>—</td><td>—</td><td>✓</td></tr>
+                  <tr><td>Dukungan</td><td>Email</td><td>Prioritas</td><td>24/7</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section id="harga" class="section alt">
+          <div class="container">
+            <h2 class="section-title">Pilih Paket</h2>
+            <div class="grid grid-3 pricing">
+              <div class="price-card">
+                <h3>Personal</h3>
+                <p class="price">Rp99k<span>/bln</span></p>
+                <ul class="features">
+                  <li>Tanpa watermark</li>
+                  <li>Kompresi cerdas</li>
+                  <li>Batas 2 GB/file</li>
+                </ul>
+                <a class="btn btn-outline" href="#">Coba Personal</a>
+              </div>
+              <div class="price-card featured">
+                <div class="tag">Terpopuler</div>
+                <h3>Agency</h3>
+                <p class="price">Rp249k<span>/bln</span></p>
+                <ul class="features">
+                  <li>Semua di Personal</li>
+                  <li>Batch processing</li>
+                  <li>Preset kustom</li>
+                </ul>
+                <a class="btn btn-primary" href="#">Pilih Agency</a>
+              </div>
+              <div class="price-card">
+                <h3>Super</h3>
+                <p class="price">Rp499k<span>/bln</span></p>
+                <ul class="features">
+                  <li>Semua di Agency</li>
+                  <li>Kecepatan prioritas</li>
+                  <li>Dukungan 24/7</li>
+                </ul>
+                <a class="btn btn-contrast" href="#">Go Super</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="bonus" class="section">
+          <div class="container">
+            <h2 class="section-title">Bonus Eksklusif</h2>
+            <div class="grid grid-2">
+              <div class="card bonus">
+                <h3>50 Preset Sosial</h3>
+                <p>Template rasio dan bitrate optimal untuk TikTok, IG, YouTube, dan Shorts.</p>
+              </div>
+              <div class="card bonus">
+                <h3>Pack Transisi</h3>
+                <p>20 transisi halus untuk loop seamless dan bumper promosi.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="faq" class="section alt">
+          <div class="container">
+            <h2 class="section-title">Pertanyaan Umum</h2>
+            <div class="faq">
+              <details>
+                <summary>Apakah hasilnya tanpa watermark?</summary>
+                <div class="answer">Ya, semua paket menghasilkan video tanpa watermark.</div>
+              </details>
+              <details>
+                <summary>Apakah file saya aman?</summary>
+                <div class="answer">Pemrosesan terenkripsi. File dihapus otomatis setelah selesai.</div>
+              </details>
+              <details>
+                <summary>Apakah bisa digunakan di HP?</summary>
+                <div class="answer">Bisa, aplikasi web ini mobile-first dan berjalan di peramban modern.</div>
+              </details>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer" id="kontak">
+        <div class="container footer-grid">
+          <div class="footer-brand">
+            <span class="logo-dot" aria-hidden="true"></span>
+            <span class="brand-text">LoopLess</span>
+          </div>
+          <nav class="footer-nav">
+            <a href="#fitur">Fitur</a>
+            <a href="#harga">Pricing</a>
+            <a href="#faq">FAQ</a>
+          </nav>
+          <div class="copy">© <span id="year"></span> LoopLess. All rights reserved.</div>
+        </div>
+      </footer>
+    </div>
+    -->
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
